@@ -110,11 +110,11 @@ const StyledMain = styled('main')`
 const StyledTitleContainer = styled('div')`
   position: relative;
   padding: 130px 20px 0;
-  margin-bottom: 160px;
+  margin-bottom: 100px;
   background-image: url('/img/grid-background.jpg');
   background-size: cover;
   ${mq[1]} {
-    margin-bottom: 100px;
+    margin-bottom: 60px;
   }
   .info-container {
     position: relative;
